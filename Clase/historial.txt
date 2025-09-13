@@ -1,0 +1,8 @@
+29/8/2025, 6:36:40 p. m. - Área rectángulo (base=12, altura=14) = 168.00
+29/8/2025, 6:36:50 p. m. - Área círculo (radio=3) = 28.27
+29/8/2025, 7:09:34 p. m. - Área rectángulo (base=12, altura=16) = 192.00
+29/8/2025, 7:10:09 p. m. - Área círculo (radio=45) = 6361.73
+29/8/2025, 7:10:45 p. m. - Área triángulo (base=56, altura=79) = 2212.00
+29/8/2025, 8:14:42 p. m. - Área octágono (lado=15) = 1086.40
+29/8/2025, 8:22:08 p. m. - Área rectángulo (base=4, altura=4) = 16.00
+29/8/2025, 8:41:30 p. m. - Perímetro círculo (radio=4) = 25.13

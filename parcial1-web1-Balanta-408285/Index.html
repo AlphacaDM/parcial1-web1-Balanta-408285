@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facebook SPA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <img src="assets/logo.png" alt="Logo de la aplicación" class="logo">
+    <input type="text" placeholder="Buscar..." class="search-bar">
+    <nav>
+      <ul>
+        <li><button onclick="navigate('muro')">Muro</button></li>
+        <li><button onclick="navigate('info')">Info</button></li>
+        <li><button onclick="navigate('photos')">Photos</button></li>
+        <li><button onclick="navigate('boxes')">Boxes</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="muro" class="content-section">Bienvenido al muro.</section>
+    <section id="info" class="content-section hidden">Información del perfil.</section>
+    <section id="photos" class="content-section hidden">Galería de fotos.</section>
+    <section id="boxes" class="content-section hidden">Cajas de contenido.</section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
