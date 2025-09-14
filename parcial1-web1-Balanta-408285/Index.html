@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Facebook SPA</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rayquaza SPA</title>
+  <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
 
   <header>
-    <img src="assets/logo.png" alt="Logo de la aplicación" class="logo">
-    <input type="text" placeholder="Buscar..." class="search-bar">
+    <img src="assets/logo.png" alt="Logo" class="logo"/>
+    <input type="text" class="search-bar" placeholder="Buscar..."/>
     <nav>
       <ul>
         <li><button onclick="navigate('muro')">Muro</button></li>
@@ -22,10 +22,95 @@
   </header>
 
   <main>
-    <section id="muro" class="content-section">Bienvenido al muro.</section>
-    <section id="info" class="content-section hidden">Información del perfil.</section>
-    <section id="photos" class="content-section hidden">Galería de fotos.</section>
-    <section id="boxes" class="content-section hidden">Cajas de contenido.</section>
+    <section id="muro" class="content-section">
+      <div class="post">
+        <div class="post-header">
+          <img src="assets/avatar.jpg" alt="Avatar" class="avatar-small"/>
+          <div>
+            <strong>Luis Balanta</strong><br>
+            <span class="post-date">Publicado hace 1 hora</span>
+          </div>
+        </div>
+        <p class="post-content">¡Ando buscando al que invento la semana de parciales! 🤬🔪</p>
+        <div class="post-footer">
+          <button>👍 Me gusta</button>
+          <button>💬 Comentar</button>
+          <button>🔁 Compartir</button>
+        </div>
+      </div>
+
+      <div class="post">
+        <div class="post-header">
+          <img src="assets/avatar.jpg" alt="Avatar" class="avatar-small"/>
+          <div>
+            <strong>Luis Balanta</strong><br>
+            <span class="post-date">Publicado ayer</span>
+          </div>
+        </div>
+        <p class="post-content">Hoy follo. 🥵 Y mañana arroz con spaguetti. 🥄🍚</p>
+        <div class="post-footer">
+          <button>👍 Me gusta</button>
+          <button>💬 Comentar</button>
+          <button>🔁 Compartir</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="info" class="content-section hidden">
+      <div class="info-container">
+        <aside class="sidebar">
+          <img src="assets/avatar.jpg" alt="Avatar" class="avatar"/>
+          <h3>Luis Balanta</h3>
+          <ul>
+            <li>Información</li>
+            <li>Email</li>
+            <li>Teléfono</li>
+            <li>Intereses</li>
+            <li>Situación sentimental</li>
+            <li><a href="#">Ver todos</a></li>
+          </ul>
+        </aside>
+        <div class="info-content">
+          <h2>Info</h2>
+          <p><strong>Email:</strong> negrocachondo5@gmail.com</p>
+          <p><strong>Teléfono:</strong> +57 305 275 7406</p>
+          <p><strong>Intereses:</strong> Astronomia, Programacion, Dominar el mundo.</p>
+          <p><strong>Situación sentimental:</strong> Que le importa</p>
+          <div class="info-footer">
+            <button>👍 Me gusta</button>
+            <button>💬 Compartir</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="photos" class="content-section hidden">
+      <h2>Fotos destacadas</h2>
+      <div class="photo-grid">
+        <img src="assets/foto1.jpg" alt="Foto 1">
+        <img src="assets/foto2.jpg" alt="Foto 2">
+        <img src="assets/foto3.jpg" alt="Foto 3">
+        <img src="assets/foto4.jpg" alt="Foto 4">
+      </div>
+    </section>
+
+    <section id="boxes" class="content-section hidden">
+      <h2>Mis cajas destacadas</h2>
+      <div class="box-grid">
+        <div class="box-card">
+          <h3>Logros</h3>
+          <p>Has completado tu certificado de Github.</p>
+        </div>
+        <div class="box-card">
+          <h3>Estadísticas</h3>
+          <p>2 comentarios hoy<br>1 despliegue en Vercel</p>
+        </div>
+        <div class="box-card">
+          <h3>Favoritos</h3>
+          <p>Rayquaza, VS Code, GitHub</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <script src="app.js"></script>

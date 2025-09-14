@@ -5,10 +5,10 @@
 **Curso:**Programacion Web 1  
 
 
-## 📹 Video explicativo
+##  Video explicativo
 
-[Video en YouTube](https://youtu.be/tu-enlace)
+[Video en Drive](https://drive.google.com/drive/folders/14YvFqq7hbuCfm6z68pvst_8aTph4oH0V?usp=drive_link)
 
-## 🌐 Aplicación desplegada
+##  Despliegue en Vercel
 
-[Ver en Vercel](https://tuusuario.vercel.app)
+[Ver en Vercel]()
