@@ -7,8 +7,8 @@
 
 ##  Video explicativo
 
-[Video en Drive](https://drive.google.com/drive/folders/14YvFqq7hbuCfm6z68pvst_8aTph4oH0V?usp=drive_link)
+[Video en Drive](https://drive.google.com/drive/folders/14YvFqq7hbuCfm6z68pvst_8aTph4oH0V?usp=sharing)
 
 ##  Despliegue en Vercel
 
-[Ver en Vercel](https://parcial1-web1-balanta-408285-set5-evvpx09hh.vercel.app)
+[Ver en Vercel](https://parcial1-web1-balanta-40828-git-070efb-alphas-projects-63b556c3.vercel.app?_vercel_share=lvJXcxjUK1ftfhckHIEX7VNThg9ILa3u)
